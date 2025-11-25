@@ -1,6 +1,6 @@
 {
     "name" : "寸图智裁",
-    "appid" : "__UNI__DE2F9F1",
+    "appid" : "请替换为您的应用ID",
     "description" : "一款专为年轻人打造的「青春风图片裁剪工具」，用圆润简洁的设计、零学习成本的操作，轻松搞定所有图片尺寸需求！",
     "versionName" : "1.0.2",
     "versionCode" : 102,
@@ -83,7 +83,7 @@
     "quickapp" : {},
     /* 小程序特有相关 */
     "mp-weixin" : {
-        "appid" : "wxc1ad110a0b4eec25",
+        "appid" : "请替换为您的微信小程序ID",
         "setting" : {
             "urlCheck" : false,
             "minified" : true,
@@ -123,31 +123,32 @@
         ],
         "distribute" : {
             "icons" : {
-                "foreground" : "D:/Desktop/寸图智裁logo.png",
-                "background" : "D:/Desktop/寸图智裁logo.png"
+                "foreground" : "static/logo.png",
+                "background" : "static/logo.png"
             },
             "splashScreens" : {
-                "startWindowIcon" : "D:/Desktop/寸图智裁logo.png"
+                "startWindowIcon" : "static/logo.png"
             },
             "bundleName" : "sizeai.crop.huawei",
             "signingConfigs" : {
+                "comment" : "请配置您自己的签名证书",
                 "default" : {
-                    "certpath" : "c:\\Users\\张启博\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1762353164693.cer",
-                    "keyAlias" : "debugKey",
-                    "keyPassword" : "0000001BD2A66059D58E150AB6FCF8450A88C165CB7B4FA048CC80083F17C0FC263BF1657F6D72C4C20065",
-                    "profile" : "c:\\Users\\张启博\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1762531917187.p7b",
+                    "certpath" : "path/to/your/debug.cer",
+                    "keyAlias" : "your-debug-alias",
+                    "keyPassword" : "your-debug-password",
+                    "profile" : "path/to/your/debug.p7b",
                     "signAlg" : "SHA256withECDSA",
-                    "storeFile" : "c:\\Users\\张启博\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1762345338682.p12",
-                    "storePassword" : "0000001BD2A66059D58E150AB6FCF8450A88C165CB7B4FA048CC80083F17C0FC263BF1657F6D72C4C20065"
+                    "storeFile" : "path/to/your/debug.p12",
+                    "storePassword" : "your-debug-store-password"
                 },
                 "release" : {
-                    "certpath" : "D:/Software/devecostudio/harmony-configs/寸图智裁.cer",
-                    "keyAlias" : "sizeai",
-                    "keyPassword" : "0000001ABBDA74AAFF24EEE2136F2306D7B79A24421A52CC54699BA9BB5E999E998DB558752D4D36732B",
-                    "profile" : "D:/Software/devecostudio/harmony-configs/sizeaiRelease.p7b",
+                    "certpath" : "path/to/your/release.cer",
+                    "keyAlias" : "your-release-alias",
+                    "keyPassword" : "your-release-password",
+                    "profile" : "path/to/your/release.p7b",
                     "signAlg" : "SHA256withECDSA",
-                    "storeFile" : "D:/Software/devecostudio/harmony-configs/sizeAi.p12",
-                    "storePassword" : "0000001A26EAFD289608737D887942EA49BACE3B8DC1375667E37D5E21EB62EEC63E8E70D17351311EEE"
+                    "storeFile" : "path/to/your/release.p12",
+                    "storePassword" : "your-release-store-password"
                 }
             }
         }

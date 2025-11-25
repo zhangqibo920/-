@@ -1,0 +1,159 @@
+{
+    "name" : "寸图智裁",
+    "appid" : "__UNI__DE2F9F1",
+    "description" : "一款专为年轻人打造的「青春风图片裁剪工具」，用圆润简洁的设计、零学习成本的操作，轻松搞定所有图片尺寸需求！",
+    "versionName" : "1.0.2",
+    "versionCode" : 102,
+    "transformPx" : false,
+    /* 5+App特有相关 */
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "scss" : true,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        /* 模块配置 */
+        "modules" : {},
+        /* 应用发布信息 */
+        "distribute" : {
+            /* android打包配置 */
+            "android" : {
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_LOGS\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.GET_ACCOUNTS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+                    "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
+                ]
+            },
+            /* ios打包配置 */
+            "ios" : {},
+            /* SDK配置 */
+            "sdkConfigs" : {},
+            "icons" : {
+                "android" : {
+                    "hdpi" : "unpackage/res/icons/72x72.png",
+                    "xhdpi" : "unpackage/res/icons/96x96.png",
+                    "xxhdpi" : "unpackage/res/icons/144x144.png",
+                    "xxxhdpi" : "unpackage/res/icons/192x192.png"
+                },
+                "ios" : {
+                    "appstore" : "unpackage/res/icons/1024x1024.png",
+                    "ipad" : {
+                        "app" : "unpackage/res/icons/76x76.png",
+                        "app@2x" : "unpackage/res/icons/152x152.png",
+                        "notification" : "unpackage/res/icons/20x20.png",
+                        "notification@2x" : "unpackage/res/icons/40x40.png",
+                        "proapp@2x" : "unpackage/res/icons/167x167.png",
+                        "settings" : "unpackage/res/icons/29x29.png",
+                        "settings@2x" : "unpackage/res/icons/58x58.png",
+                        "spotlight" : "unpackage/res/icons/40x40.png",
+                        "spotlight@2x" : "unpackage/res/icons/80x80.png"
+                    },
+                    "iphone" : {
+                        "app@2x" : "unpackage/res/icons/120x120.png",
+                        "app@3x" : "unpackage/res/icons/180x180.png",
+                        "notification@2x" : "unpackage/res/icons/40x40.png",
+                        "notification@3x" : "unpackage/res/icons/60x60.png",
+                        "settings@2x" : "unpackage/res/icons/58x58.png",
+                        "settings@3x" : "unpackage/res/icons/87x87.png",
+                        "spotlight@2x" : "unpackage/res/icons/80x80.png",
+                        "spotlight@3x" : "unpackage/res/icons/120x120.png"
+                    }
+                }
+            }
+        }
+    },
+    /* 快应用特有相关 */
+    "quickapp" : {},
+    /* 小程序特有相关 */
+    "mp-weixin" : {
+        "appid" : "wxc1ad110a0b4eec25",
+        "setting" : {
+            "urlCheck" : false,
+            "minified" : true,
+            "es6" : true
+        },
+        "usingComponents" : true,
+        "permission" : {
+            "scope.writePhotosAlbum" : {
+                "desc" : "你的图片将保存到手机相册"
+            },
+            "scope.readPhotosAlbum" : {
+                "desc" : "需要读取相册权限以便保存图片"
+            }
+        },
+        "requiredBackgroundModes" : [ "album" ]
+    },
+    "mp-alipay" : {
+        "usingComponents" : true,
+        "component2" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true
+    },
+    "app-harmony" : {
+        "package" : "com.sizeai.crop",
+        "minSdkVersion" : 9,
+        "targetSdkVersion" : 12,
+        "permissions" : [
+            "ohos.permission.READ_MEDIA",
+            "ohos.permission.WRITE_MEDIA",
+            "ohos.permission.CAMERA",
+            "ohos.permission.READ_MEDIA_IMAGES",
+            "ohos.permission.WRITE_MEDIA_IMAGES"
+        ],
+        "distribute" : {
+            "icons" : {
+                "foreground" : "D:/Desktop/寸图智裁logo.png",
+                "background" : "D:/Desktop/寸图智裁logo.png"
+            },
+            "splashScreens" : {
+                "startWindowIcon" : "D:/Desktop/寸图智裁logo.png"
+            },
+            "bundleName" : "sizeai.crop.huawei",
+            "signingConfigs" : {
+                "default" : {
+                    "certpath" : "c:\\Users\\张启博\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1762353164693.cer",
+                    "keyAlias" : "debugKey",
+                    "keyPassword" : "0000001BD2A66059D58E150AB6FCF8450A88C165CB7B4FA048CC80083F17C0FC263BF1657F6D72C4C20065",
+                    "profile" : "c:\\Users\\张启博\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1762531917187.p7b",
+                    "signAlg" : "SHA256withECDSA",
+                    "storeFile" : "c:\\Users\\张启博\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1762345338682.p12",
+                    "storePassword" : "0000001BD2A66059D58E150AB6FCF8450A88C165CB7B4FA048CC80083F17C0FC263BF1657F6D72C4C20065"
+                },
+                "release" : {
+                    "certpath" : "D:/Software/devecostudio/harmony-configs/寸图智裁.cer",
+                    "keyAlias" : "sizeai",
+                    "keyPassword" : "0000001ABBDA74AAFF24EEE2136F2306D7B79A24421A52CC54699BA9BB5E999E998DB558752D4D36732B",
+                    "profile" : "D:/Software/devecostudio/harmony-configs/sizeaiRelease.p7b",
+                    "signAlg" : "SHA256withECDSA",
+                    "storeFile" : "D:/Software/devecostudio/harmony-configs/sizeAi.p12",
+                    "storePassword" : "0000001A26EAFD289608737D887942EA49BACE3B8DC1375667E37D5E21EB62EEC63E8E70D17351311EEE"
+                }
+            }
+        }
+    },
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "vueVersion" : "3"
+}

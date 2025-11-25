@@ -1,0 +1,135 @@
+{
+	"easycom": {
+	    "autoscan": true,
+	    "custom": {
+	      "^tn-(.*)-(item|group)$": "@/uni_modules/tuniaoui-vue3/components/$1/src/$1-$2.vue",
+	      "^tn-(.*)": "@/uni_modules/tuniaoui-vue3/components/$1/src/$1.vue"
+	    }
+	  },
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "寸图智裁"
+			}
+		},
+		{
+			"path": "pages/upload/upload",
+			"style": {
+				"navigationBarTitleText": "上传图片"
+			}
+		},
+		{
+			"path": "pages/size/size",
+			"style": {
+				"navigationBarTitleText": "选择尺寸"
+			}
+		},
+		{
+			"path": "pages/crop/crop",
+			"style": {
+				"navigationBarTitleText": "裁剪图片",
+				"app-plus": {
+					"background": "#ffffff",
+					"bounce": "vertical"
+				}
+			}
+		},
+		{
+			"path": "pages/result/result",
+			"style": {
+				"navigationBarTitleText": "裁剪结果"
+			}
+		},
+		{
+			"path": "pages/settings/settings",
+			"style": {
+				"navigationBarTitleText": "设置"
+			}
+		},
+		{
+			"path": "pages/privacy/privacy",
+			"style": {
+				"navigationBarTitleText": "隐私政策"
+			}
+		},
+		{
+			"path": "pages/agreement/agreement",
+			"style": {
+				"navigationBarTitleText": "用户协议"
+			}
+		},
+		{
+			"path": "pages/compress/compress",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/more/more",
+			"style": {
+				"navigationBarTitleText": "更多"
+			}
+		},
+		{
+			"path": "pages/watermark/watermark",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "寸图智裁",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8",
+		"app-plus": {
+			"background": "#F8F8F8",
+			"bounce": "vertical"
+		},
+		"mp-harmony": {
+			"navigationStyle": "default"
+		}
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#43b5fb",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabbar/home.png",
+				"selectedIconPath": "static/tabbar/home-active.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/more/more",
+				"iconPath": "/static/tabbar/more.png",
+				"selectedIconPath": "/static/tabbar/more-active.png",
+				"text": "更多"
+			},
+			{
+				"pagePath": "pages/settings/settings",
+				"iconPath": "static/tabbar/settings.png",
+				"selectedIconPath": "static/tabbar/settings-active.png",
+				"text": "设置"
+			}
+		]
+	},
+	"condition": {
+		"current": 0,
+		"list": [
+			{
+				"name": "微信小程序",
+				"path": "pages/index/index",
+				"query": "platform=mp-weixin"
+			},
+			{
+				"name": "鸿蒙App",
+				"path": "pages/index/index",
+				"query": "platform=app-harmony"
+			}
+		]
+	}
+}

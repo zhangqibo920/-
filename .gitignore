@@ -120,3 +120,5 @@ harmony-configs/
 # Temporary files
 *.tmp
 *.temp
+
+manifest.json

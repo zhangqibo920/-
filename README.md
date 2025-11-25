@@ -1,6 +1,25 @@
-# 寸图智裁 - 自动裁剪图片工具
+<div align="center">
+  <img src="static/logo.jpg" width="120" height="120" alt="寸图智裁 Logo" style="border-radius: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <h1>寸图智裁</h1>
+  <p><strong>智能图片处理专家</strong> | 自动裁剪图片工具</p>
+  
+  [![Version](https://img.shields.io/badge/version-1.0.2-blue.svg)](https://github.com/your-username/your-repo)
+  [![Platform](https://img.shields.io/badge/platform-uni--app-green.svg)](https://uniapp.dcloud.io/)
+  [![License](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+</div>
 
-## 项目简介
+---
+
+## 🎯 项目简介
+
+寸图智裁是一款专注于**预设标准尺寸 + 自动精准裁剪**的智能图片处理工具，采用圆润简洁的年轻化设计，零学习成本操作，轻松搞定所有图片尺寸需求！
+
+### ✨ 核心优势
+- 🚀 **零学习成本** - 简洁直观的操作界面
+- 🎯 **精准裁剪** - 智能识别 + 手动微调
+- 📱 **多平台支持** - 微信小程序优先适配
+- 💾 **本地处理** - 保护隐私，无需联网
+- 🎨 **年轻化设计** - 圆润简洁的视觉风格
 
 寸图智裁是一款专注于"预设标准尺寸 + 自动精准裁剪"的工具类产品，覆盖应用商店图片（图标/截图）、证件照、打印照片等场景，满足开发者、运营人员及个人用户的高效裁剪需求。
 
@@ -138,4 +157,4 @@
 
 ## 版权声明
 
-本项目仅用于学习和演示目的，请勿用于商业用途。"# -" 
+本项目仅用于学习和演示目的，请勿用于商业用途。"# -"
